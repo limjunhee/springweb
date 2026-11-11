@@ -1,0 +1,3 @@
+DROP DATABASE mydb1012;
+
+create DATABASE mydb1012;
