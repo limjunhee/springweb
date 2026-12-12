@@ -8,7 +8,9 @@ INSERT INTO
         return_reason,
         log_date
     )
-VALUES
+VAL
+
+ES
     -- [001~025: 옥천HUB / CJ대한통운 - 간선 하차 지연 및 파손 집중군]
     (
         'ORD-202601-001',
